@@ -24,7 +24,7 @@ A maintainer will then take a look and can reopen your pull request.
 ## A note on AI tools
 Before introducing yourself, please read our [AI usage policy](https://docs.sunpy.org/en/latest/dev_guide/contents/ai_usage.html).
 It does not allow pull requests generated with AI tools for the sake of contributing, such as automated bug hunts or drive-by fixes, or where the author cannot explain the motivation and implementation.
-In short: **any contribution should be worth more to the project than the effort required to review it.**
+In short: **any contribution should be worth more to the project than the effort required to review it**, and **technical correctness alone does not mean we will accept the contribution.**
 """
 
 maintainer_preamble = """
