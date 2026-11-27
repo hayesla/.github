@@ -7,6 +7,7 @@
 # Pull requests are opened with the workflow token, which requires "Allow
 # GitHub Actions to create and approve pull requests" to be enabled in the
 # repository's Actions settings.
+# Note: this is copied from astropy's .github. 
 
 name: Update vetting allowlist
 

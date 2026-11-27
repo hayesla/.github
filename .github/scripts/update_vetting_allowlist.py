@@ -13,6 +13,8 @@ When users are added, the "last-updated" time is set to now.
 Uses the GitHub GraphQL API, which allows the merged pull request counts of
 many users to be fetched in one request, with the token from the GITHUB_TOKEN
 environment variable, and only the standard library.
+
+Note: This is copied directly from astropy's .github.
 """
 
 import json
