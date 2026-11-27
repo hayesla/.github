@@ -5,6 +5,7 @@ enabled = true
 [tool.gilesbot.org_vetting]
 enabled = true
 allowlist = "https://raw.githubusercontent.com/sunpy/.github/main/contributor-allowlist.txt" 
+message = """
 Hi 👋 and thank you for your contribution to SunPy!
 
 This pull request has been automatically closed as part of our new contributor process, but we may reopen it once you've followed the steps below.
