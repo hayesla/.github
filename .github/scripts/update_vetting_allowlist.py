@@ -30,7 +30,7 @@ LAST_UPDATED = re.compile(r"^# last-updated: (\d{4}-\d{2}-\d{2})")
 
 ORG = "sunpy"
 ALLOWLIST = "contributor-allowlist.txt"
-MIN_MERGED = 1  # merged pull requests in the organization needed to be added to the allowlist
+MIN_MERGED = 3  # merged pull requests in the organization needed to be added to the allowlist
 
 # Printed to stdout, to be used as the description of the pull request adding
 # the contributors to the allowlist, with one PR_BODY_ENTRY line per addition.
