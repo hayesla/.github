@@ -13,7 +13,7 @@ Thank you.
 - Please use the following Git commit message style
   - Use the future tense ("Adds feature" not "Added feature")
   - Limit the first line to 72 characters or less
-- **Do not post the output from Large Language Models or similar generative AI as code or comments on GitHub or any other platform.**
+- **Read our [AI usage policy](https://docs.sunpy.org/en/latest/dev_guide/contents/ai_usage.html) before opening a pull request.**
   If you use generative AI tools as an aid in developing code or documentation changes, ensure that you fully understand the proposed changes and can explain why they are the correct approach and an improvement to the current state.
   See our documentation on fair and appropriate [AI usage](https://docs.sunpy.org/en/latest/dev_guide/contents/ai_usage.html).
 
@@ -39,6 +39,10 @@ Removing this checklist may result in your pull request being automatically clos
 For further details see our documentation on the fair and appropriate [usage of AI](https://docs.sunpy.org/en/latest/dev_guide/contents/ai_usage.html).
 -->
 
+Required for all pull requests:
+- [ ] I have read the [SunPy AI usage policy](https://docs.sunpy.org/en/latest/dev_guide/contents/ai_usage.html) and this pull request follows it.
+- [ ] I have checked every change myself, and I can explain what it does and why SunPy needs it.
+
 AI tools were used for:
 - [ ] Code generation (e.g., when writing an implementation or fixing a bug)
 - [ ] Test/benchmark generation
@@ -46,4 +50,5 @@ AI tools were used for:
 - [ ] Research and understanding
 - [ ] No AI tools were used
 
+> **Pull requests containing AI-generated work that the author has not checked or cannot explain may be closed without review, even if the code is correct.**
 > Regardless of AI use, the human contributor remains fully responsible for correctness, design choices, licensing compatibility, and long-term maintainability.
