@@ -1,4 +1,4 @@
-# Thank you for contributing to SunPy
+## Thank you for contributing to SunPy
 
 ## 🚨 IMPORTANT 🚨
 
