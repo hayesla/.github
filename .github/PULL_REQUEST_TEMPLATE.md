@@ -42,7 +42,7 @@ For further details see our documentation on the fair and appropriate [usage of 
 
 Required for all pull requests:
 - [ ] I have read the [SunPy AI usage policy](https://docs.sunpy.org/en/latest/dev_guide/contents/ai_usage.html) and this pull request follows it.
-- [ ] I have checked every change myself, and I can explain what it does and why SunPy needs it.
+- [ ] I have checked every change myself, and I can explain what it does and why SunPy needs it in my own words.
 
 AI tools were used for:
 - [ ] Code generation (e.g., when writing an implementation or fixing a bug)
