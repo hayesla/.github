@@ -51,5 +51,5 @@ AI tools were used for:
 - [ ] Research and understanding
 - [ ] No AI tools were used
 
-> **Pull requests containing AI-generated work that the author has not checked or cannot explain may be closed without review, even if the code is correct.**
+> **We do not accept AI-generated pull requests made for the sake of contributing.** This includes automated bug hunts and drive-by fixes, even when they are technically correct.
 > Regardless of AI use, the human contributor remains fully responsible for correctness, design choices, licensing compatibility, and long-term maintainability.
